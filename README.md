@@ -2,7 +2,7 @@
 
 Análisis de 2,4 millones de transacciones de tarjetas de Masterplop (enero a junio de 2024) para calcular los indicadores pedidos por la gerencia y el costo de la campaña de cashback de mayo de 2024.
 
-**Dashboard en Power BI:** [ver dashboard publicado](https://app.powerbi.com/view?r=eyJrIjoiNDZmMWE0ZDItMTY4My00OTZhLWJiNDItMWVjNmYxMmVmNWI3IiwidCI6ImJhYjBiNjc5LWJkNWYtNGZlOC1iNTE2LWM2YjhiMzE3Yzc4MiIsImMiOjR9)
+**Dashboard en Power BI:** [ver dashboard publicado](https://app.powerbi.com/view?r=eyJrIjoiMmEwZWFiMzEtY2NiNy00ZjA4LTk3YzAtYmIzODhlYWUxYzQ2IiwidCI6ImJhYjBiNjc5LWJkNWYtNGZlOC1iNTE2LWM2YjhiMzE3Yzc4MiIsImMiOjR9)
 
 También está el archivo `dashboard/masterplop_dashboard.pbix` y una versión en PDF (`dashboard/masterplop_dashboard.pdf`).
 
