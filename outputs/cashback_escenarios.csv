@@ -1,0 +1,7 @@
+orden,escenario,tarjetas,costo
+1,Criterio aplicado,4029,178608.88
+2,Restando devoluciones,4029,178471.62
+3,Usando flag is_xb,3958,135321.01
+4,Incluyendo débito,4720,197496.98
+5,Tope por compra,4029,408609.00
+6,Sin tope,4029,512906.23

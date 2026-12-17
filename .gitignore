@@ -1,0 +1,4 @@
+data/
+db_transac.csv
+*.duckdb
+*.duckdb.wal
